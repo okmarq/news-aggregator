@@ -22,6 +22,7 @@ You'll need PHP 8.2+, Composer, and MySQL 8.
 ```bash
 composer create-project laravel/laravel news-aggregator
 cd news-aggregator
+php artisan key:generate
 composer require laravel/sanctum
 php artisan install:api
 ```
